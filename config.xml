@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<proxies>
+    <proxy>
+        <name>blog</name>
+        <backend>http://127.0.0.1:3034</backend>
+        <listen>127.0.0.1:3035</listen>
+        <path>/blog</path>
+    </proxy>
+    <proxy>
+        <name>games</name>
+        <backend>http://127.0.0.1:8080</backend>
+        <listen>127.0.0.1:8081</listen>
+        <path>/games</path>
+    </proxy>
+</proxies>
